@@ -6,3 +6,8 @@ Vlora
 Prizreni
 Peja
 Shkodra
+Berlin
+Vienna
+London
+Barcelona
+Copenhagen
