@@ -11,3 +11,8 @@ Vienna
 London
 Barcelona
 Copenhagen
+New York City
+Shanghai
+Tokyo
+Dubai
+Cairo
